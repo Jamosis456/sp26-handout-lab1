@@ -7,6 +7,7 @@ import sys
 sys.path.append('.')
 from src.q1 import validate_password
 
+
 def set_password() -> None:
     """
     1. Ask the user to input a password
@@ -14,5 +15,9 @@ def set_password() -> None:
        requirements which are not met and go back to step 1.
        (Keep repeating until password is valid)
     """
-    # This function will require calling validate_password from q1
-    pass
+    while True:
+        password = input("Enter a password: ")
+
+        if validate_password(password):
+            print("Password set successfully.")
+            break
